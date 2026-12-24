@@ -1,10 +1,10 @@
 # TikTok captions
 
-## Video 29: The Night They Nuked Space
-Post it on 2026-12-24 at 17:30 (Sri Lanka time). Choose Everyone and turn on the AI label.
+## Video 30: America's Deadliest Fire Nobody Remembers
+Post it on 2026-12-25 at 17:30 (Sri Lanka time). Choose Everyone and turn on the AI label. For the cover, tap Edit cover and slide to the very end.
 
 ~~~~text
-In 1962 the US set off a hydrogen bomb in space, and Hawaii's streetlights went dark. ☢️ Did you know this happened?
+America's deadliest fire killed over 1,200 people, and almost nobody remembers it. 🔥 Had you ever heard of Peshtigo?
 
-#truestory #scarytok #creepytok #mystery #StarfishPrime #coldwar
+#truestory #scarytok #creepytok #mystery #PeshtigoFire #history
 ~~~~
