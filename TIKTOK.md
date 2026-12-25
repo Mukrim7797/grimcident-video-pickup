@@ -1,10 +1,10 @@
 # TikTok captions
 
-## Video 30: America's Deadliest Fire Nobody Remembers
-Post it on 2026-12-25 at 17:30 (Sri Lanka time). Choose Everyone and turn on the AI label.
+## Video 31: The Navy Ship That Vanished With 306 Aboard
+Post it on 2026-12-26 at 17:30 (Sri Lanka time). Choose Everyone and turn on the AI label.
 
 ~~~~text
-America's deadliest fire killed over 1,200 people, and almost nobody remembers it. 🔥 Had you ever heard of Peshtigo?
+A US Navy ship vanished with 306 people. Then two of her sister ships vanished too. 🌊 What do you think happened?
 
-#truestory #scarytok #creepytok #mystery #PeshtigoFire #history
+#truestory #scarytok #creepytok #mystery #USSCyclops #lostatsea
 ~~~~
