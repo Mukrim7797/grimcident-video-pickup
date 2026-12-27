@@ -1,12 +1,12 @@
 # TikTok captions
 
-## Video 32: The Fjord That Rang the Planet
-Post it on 2026-12-27 at 17:30 (Sri Lanka time). Choose Everyone and turn on the AI label.
+## Video 33: The Volcano That Grew in a Cornfield
+Post it on 2026-12-28 at 17:30 (Sri Lanka time). Choose Everyone and turn on the AI label.
 
 ~~~~text
-The whole Earth hummed for nine days in 2023, and this fjord was the reason. 🌍 Did you hear about it?
+A crack opened in his cornfield. The next day, it was a volcano about 50 metres tall. 🌋 Would you go back for the harvest?
 
 Music: Scott Buckley (CC BY 4.0)
 
-#truestory #scarytok #creepytok #mystery #greenland #megatsunami
+#truestory #scarytok #mystery #paricutin #volcano #mexico
 ~~~~
